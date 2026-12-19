@@ -8,8 +8,8 @@
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#111311",
-  "theme_color": "#111311",
+  "background_color": "#101a17",
+  "theme_color": "#101a17",
   "icons": [
     {
       "src": "assets/fA5-logo.svg",
