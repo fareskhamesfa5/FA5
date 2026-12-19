@@ -1,12 +1,14 @@
 "use strict";
 
-const CACHE_NAME = "fa5-pwa-v3";
+const CACHE_NAME = "fa5-pwa-winter-2026";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./manifest.json",
   "./css/styles.css",
+  "./css/christmas-2026.css",
   "./js/main.js",
+  "./js/christmas-2026.js",
   "./assets/fA5-logo.svg",
   "./assets/pwa-icon.svg",
   "./assets/My%20fares.jpeg"
