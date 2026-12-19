@@ -129,3 +129,16 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opac
 .winter-ribbon span{white-space:nowrap}.winter-ribbon i{color:#e6ca92}
 @media(max-width:760px){.hero{min-height:720px}.hero h1{font-size:clamp(48px,13vw,76px);letter-spacing:-2px}.winter-sticker{width:66px;height:66px;font-size:9px}.winter-sticker--red{top:12%;left:1%}.winter-sticker--gold{right:1%;bottom:8%}.winter-topline{font-size:9px}.section-pad{padding-block:76px}.contact-shell{padding:22px}}
 @media(prefers-reduced-motion:reduce){.winter-flake{display:none}.winter-sticker{transform:none}}
+
+
+/* Contrast fix: make the highlighted intro statement readable on the dark winter palette. */
+.intro-copy .large-copy,
+.intro-copy p.large-copy {
+  color: #f5efe4 !important;
+  opacity: 1;
+  text-shadow: 0 1px 0 rgba(0,0,0,.12);
+}
+.theme-light .intro-copy .large-copy,
+.theme-light .intro-copy p.large-copy {
+  color: #24372c !important;
+}
